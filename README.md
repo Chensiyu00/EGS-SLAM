@@ -1,2 +1,4 @@
+
+
 # EGS-SLAM
-The implement of EGS-SLAM
+An implementation of EGS-SLAM
